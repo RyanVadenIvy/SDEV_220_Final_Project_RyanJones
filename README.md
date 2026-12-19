@@ -33,6 +33,14 @@ python3 -m venv .venv
 .venv\Scripts\python.exe src\main.py
 ```
 
+
+**macOS / Linux (Terminal):**
+```bash
+.venv/bin/python src/main.py
+```
+
+
+
 ## How to use
 
 1. Enter an employee's name in the input box, choose their role (`Cook`, `Prep`, or `Dishwasher`), and click Add Staff.

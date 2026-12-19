@@ -41,7 +41,7 @@ Opens a desktop GUI window titled "Kitchen Schedule" with an empty 7-day schedul
 ## Project structure
 
 ```text
-kitchen-schedule-builder/
+SDEV_220_Final_Project_RyanJones/
 ├── README.md
 ├── requirements.txt
 ├── data/

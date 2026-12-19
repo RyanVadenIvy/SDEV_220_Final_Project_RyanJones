@@ -20,16 +20,17 @@ python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
+**macOS / Linux:**
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+
 ## How to run
 
 ```powershell
 .venv\Scripts\python.exe src\main.py
-```
-
-Expected output:
-
-```text
-Opens a desktop GUI window titled "Kitchen Schedule" with an empty 7-day schedule table that has controls to add, update, and remove staff.
 ```
 
 ## How to use
